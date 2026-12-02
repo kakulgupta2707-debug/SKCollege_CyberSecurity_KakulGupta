@@ -130,7 +130,7 @@ Screenshots of the following activities are included in the "Screenshots" folder
 
 7. Demo Video
 
-Demo video link: To be added after uploading the video to Google Drive.
+Demo video link:
 
 8. AI Usage Declaration
 
