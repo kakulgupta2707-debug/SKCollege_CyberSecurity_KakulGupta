@@ -62,7 +62,7 @@ Screenshots of the following activities are included in the "Screenshots" folder
 
 7. Demo Video
 
-Demo video link:
+Demo video link:https://drive.google.com/file/d/1BTNI3sVcJy6okDIbZsN2phimb6aBXAE0/view?usp=drivesdk
 
 8. AI Usage Declaration
 
